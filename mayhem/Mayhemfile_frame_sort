@@ -1,0 +1,10 @@
+project: savantenvs/datatable
+target: frame_sort
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/frame_sort/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_frame_sort
+    libfuzzer: true
+    timeout: 10

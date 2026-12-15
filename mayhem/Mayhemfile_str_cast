@@ -1,0 +1,10 @@
+project: savantenvs/datatable
+target: str_cast
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/str_cast/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_str_cast
+    libfuzzer: true
+    timeout: 10

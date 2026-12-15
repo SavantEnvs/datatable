@@ -1,0 +1,10 @@
+project: savantenvs/datatable
+target: frame_repr
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/frame_repr/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_frame_repr
+    libfuzzer: true
+    timeout: 10

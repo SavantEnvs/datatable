@@ -1,0 +1,10 @@
+project: savantenvs/datatable
+target: fread_jay
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fread_jay/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_fread_jay
+    libfuzzer: true
+    timeout: 10
